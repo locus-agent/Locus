@@ -37,6 +37,7 @@ POLYMARKET_PRIVATE_KEY = os.getenv("POLYMARKET_PRIVATE_KEY", "")
 # POLYMARKET_PRIVATE_KEY.
 POLYMARKET_FUNDER_ADDRESS = os.getenv("POLYMARKET_FUNDER_ADDRESS", "")
 POLYMARKET_SIGNATURE_TYPE = int(os.getenv("POLYMARKET_SIGNATURE_TYPE", "3"))
+POLYMARKET_BUILDER_CODE = os.getenv("POLYMARKET_BUILDER_CODE", "")
 # Live orders: skip when the book's spread exceeds this (the apparent edge
 # is mostly spread on thin niche books).
 LIVE_MAX_SPREAD = float(os.getenv("LIVE_MAX_SPREAD", "0.05"))
